@@ -1,0 +1,2 @@
+# CalcoloEspozionee
+Diveriti lavorando
